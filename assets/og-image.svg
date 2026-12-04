@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Arial, sans-serif">
+  <rect width="1200" height="630" fill="#FAF9F6"/>
+  <rect x="60" y="60" width="1080" height="510" rx="28" fill="#FFFFFF" stroke="#D3D1C7" stroke-width="2"/>
+  <text x="110" y="150" font-size="30" font-weight="700" fill="#2C2C2A">Lucky Reels</text>
+  <text x="110" y="215" font-size="58" font-weight="700" fill="#2C2C2A">Spin the reels. Play for fun.</text>
+  <text x="110" y="266" font-size="26" fill="#5F5E5A">A free, open-source slot demo in your browser. No real money.</text>
+  <rect x="110" y="320" width="180" height="180" rx="16" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="2"/>
+  <rect x="330" y="320" width="180" height="180" rx="16" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="2"/>
+  <rect x="550" y="320" width="180" height="180" rx="16" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="2"/>
+  <text x="200" y="435" font-size="82" font-weight="700" fill="#854F0B" text-anchor="middle">7</text>
+  <text x="420" y="435" font-size="82" font-weight="700" fill="#854F0B" text-anchor="middle">🍒</text>
+  <text x="640" y="435" font-size="52" font-weight="700" fill="#854F0B" text-anchor="middle">BAR</text>
+  <rect x="800" y="320" width="290" height="76" rx="14" fill="#854F0B"/>
+  <text x="945" y="368" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="middle">Spin</text>
+  <text x="800" y="430" font-size="23" fill="#5F5E5A">1,000 virtual credits</text>
+  <text x="800" y="464" font-size="23" fill="#5F5E5A">Three reels · Clear paytable</text>
+  <text x="110" y="548" font-size="20" fill="#5F5E5A">Virtual credits only · 18+ · No wagering</text>
+</svg>
